@@ -40,7 +40,7 @@ export const invitation: Invitation = {
   quote:
     "Después de crecer y elegir juntos cada día, hemos decidido dar el siguiente paso. Y no lo imaginamos sin ustedes.",
   images: {
-    hero: { wide: fuenteBeso, tall: casaRoja },
+    hero: { wide: fuenteBeso, tall: fuenteBeso },
     closing: balcon,
     gallery: [
       { src: parejaHacienda, alt: "Viry y Ángel en la hacienda" },
