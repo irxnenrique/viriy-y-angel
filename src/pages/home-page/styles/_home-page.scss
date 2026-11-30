@@ -471,28 +471,17 @@
     height: 100svh;
     overflow: hidden;
     padding: 5svh v.$gutter;
-
-    @include v.wide {
-      flex-direction: row-reverse;
-      justify-content: center;
-      gap: clamp(3rem, 7vw, 7rem);
-    }
   }
 
   &__photos {
     position: relative;
     flex: none;
-    width: min(80vw, 24rem);
-    height: min(56svh, 34rem);
+    width: min(92vw, 34rem);
+    height: min(65svh, 48rem);
     overflow: hidden;
     border-radius: v.$radius-pill v.$radius-pill 0 0;
     background: v.$noche;
     box-shadow: 0 30px 80px rgba(0, 0, 0, 0.45);
-
-    @include v.wide {
-      width: min(36vw, 30rem);
-      height: min(78svh, 44rem);
-    }
   }
 
   &__photo {
@@ -520,13 +509,8 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    width: min(100%, 26rem);
+    width: min(100%, 28rem);
     text-align: center;
-
-    @include v.wide {
-      align-items: flex-start;
-      text-align: left;
-    }
   }
 
   &__counter {
@@ -926,6 +910,11 @@
     scroll-snap-type: x mandatory;
     scroll-padding-inline: v.$gutter;
     scrollbar-width: none;
+
+    @include v.wide {
+      padding: 0 calc(12vw + v.$gutter);
+      scroll-padding-inline: calc(12vw + v.$gutter);
+    }
 
     &::-webkit-scrollbar {
       display: none;

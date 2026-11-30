@@ -3,6 +3,7 @@ import balcon from "@app/assets/images/balcon.jpg";
 import casaRoja from "@app/assets/images/casa-roja.jpg";
 import frenteConFrente from "@app/assets/images/frente-con-frente.jpg";
 import fuenteBeso from "@app/assets/images/fuente-beso.jpg";
+import parejaHacienda from "@app/assets/images/pareja-hacienda.jpg";
 import cartagena from "@app/assets/images/historia/cartagena.jpg";
 import huacachina from "@app/assets/images/historia/huacachina.jpg";
 import londres from "@app/assets/images/historia/londres.jpg";
@@ -36,12 +37,12 @@ export const invitation: Invitation = {
   utcOffset: "-06:00",
   yearsTogether: 16,
   quote:
-    "Después de más de dieciséis años de conocernos, de crecer y de elegirnos todos los días, decidimos dar el siguiente paso. Y no lo imaginamos sin ustedes.",
+    "Después de crecer y elegir juntos cada día, hemos decidido dar el siguiente paso. Y no lo imaginamos sin ustedes.",
   images: {
     hero: { wide: fuenteBeso, tall: casaRoja },
     closing: balcon,
     gallery: [
-      { src: fuenteBeso, alt: "Viry y Ángel junto a la fuente" },
+      { src: parejaHacienda, alt: "Viry y Ángel en la hacienda" },
       { src: casaRoja, alt: "Viry y Ángel caminando de la mano" },
       { src: frenteConFrente, alt: "Viry y Ángel frente con frente" },
       { src: balcon, alt: "Viry y Ángel en el balcón" },
@@ -77,63 +78,54 @@ export const invitation: Invitation = {
     chapters: [
       {
         id: "venecia",
-        title: "Venecia",
         place: "Italia",
         photo: venecia,
         focus: "50% 62%",
       },
       {
         id: "huacachina",
-        title: "Huacachina",
         place: "Perú",
         photo: huacachina,
         focus: "45% 60%",
       },
       {
         id: "machu-picchu",
-        title: "Machu Picchu",
         place: "Perú",
         photo: machuPicchu,
         focus: "45% 60%",
       },
       {
         id: "londres",
-        title: "Londres",
         place: "Inglaterra",
         photo: londres,
         focus: "55% 55%",
       },
       {
         id: "paris",
-        title: "París",
         place: "Francia",
         photo: paris,
         focus: "45% 50%",
       },
       {
         id: "nueva-york",
-        title: "Nueva York",
         place: "Estados Unidos",
         photo: nuevaYork,
         focus: "50% 55%",
       },
       {
         id: "cartagena",
-        title: "Cartagena",
         place: "Colombia",
         photo: cartagena,
         focus: "30% 60%",
       },
       {
         id: "roma",
-        title: "Roma",
         place: "Italia",
         photo: roma,
         focus: "55% 60%",
       },
       {
         id: "siete-colores",
-        title: "Montaña de Siete Colores",
         place: "Perú",
         photo: montanaSieteColores,
         focus: "45% 60%",

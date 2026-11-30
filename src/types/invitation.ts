@@ -26,7 +26,7 @@ export type StoryChapter = {
   when?: string;
   /** Shown as a small label above the title, e.g. the country. */
   place?: string;
-  title: string;
+  title?: string;
   body?: string;
   photo: string;
   /** CSS object-position for framing the photo. */

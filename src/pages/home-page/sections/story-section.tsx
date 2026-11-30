@@ -163,13 +163,6 @@ function PinnedStory() {
         </div>
 
         <div className="story__text">
-          <div className="story__counter" aria-hidden="true">
-            <span className="story__number">
-              {String(years).padStart(2, "0")}
-            </span>
-            <span className="story__unit">{yearsLabel(years, isLast)}</span>
-          </div>
-
           <div className="story__caption" aria-live="polite">
             <AnimatePresence mode="wait" initial={false}>
               <motion.div
@@ -179,10 +172,7 @@ function PinnedStory() {
                 exit={{ opacity: 0, y: -10 }}
                 transition={{ duration: 0.55, ease }}
               >
-                {chapterKicker(chapter) && (
-                  <p className="kicker">{chapterKicker(chapter)}</p>
-                )}
-                <h3>{chapter.title}</h3>
+                {chapter.title && <h3>{chapter.title}</h3>}
                 {chapter.body && <p>{chapter.body}</p>}
               </motion.div>
             </AnimatePresence>
@@ -215,11 +205,7 @@ function StaticStory() {
               loading="lazy"
               style={{ objectPosition: chapter.focus }}
             />
-            <p className="kicker">
-              {chapterKicker(chapter) ||
-                `${chapterYears[index]} ${yearsLabel(chapterYears[index], false)}`}
-            </p>
-            <h3>{chapter.title}</h3>
+            {chapter.title && <h3>{chapter.title}</h3>}
             {chapter.body && <p>{chapter.body}</p>}
           </Reveal>
         </li>
