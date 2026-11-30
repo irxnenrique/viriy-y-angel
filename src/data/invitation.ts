@@ -162,8 +162,24 @@ export const invitation: Invitation = {
         "https://www.google.com/maps/search/?api=1&query=Rancho+El+Agave+La+Central+Colima",
     },
   ],
-  // Empty until the mass time is confirmed; the section hides itself.
-  schedule: [],
+  schedule: [
+    {
+      time: "17:00",
+      title: "Ceremonia religiosa",
+    },
+    {
+      time: "19:00",
+      title: "Coctel de bienvenida",
+    },
+    {
+      time: "20:30",
+      title: "Alimentos - Entradas",
+    },
+    {
+      time: "05:00",
+      title: "Fin de la fiesta",
+    },
+  ],
   dressCode: {
     title: "All Black",
     description:
@@ -179,7 +195,7 @@ export const invitation: Invitation = {
     body: "Su presencia es nuestro mejor regalo. Si desean tener un detalle con nosotros, el día de la boda tendremos lluvia de sobres.",
   },
   rsvp: {
-    phone: undefined,
+    phone: "+523141658027",
     deadline: undefined,
     body: "Su presencia es muy importante para nosotros. Les pedimos confirmar su asistencia.",
   },
