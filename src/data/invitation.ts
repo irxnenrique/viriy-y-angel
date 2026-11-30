@@ -4,6 +4,7 @@ import casaRoja from "@app/assets/images/casa-roja.jpg";
 import frenteConFrente from "@app/assets/images/frente-con-frente.jpg";
 import fuenteBeso from "@app/assets/images/fuente-beso.jpg";
 import parejaHacienda from "@app/assets/images/pareja-hacienda.jpg";
+import melancholyHill from "@app/assets/audio/On Melancholy Hill (Bonus Track) - Matt Forbes.mp3";
 import cartagena from "@app/assets/images/historia/cartagena.jpg";
 import huacachina from "@app/assets/images/historia/huacachina.jpg";
 import londres from "@app/assets/images/historia/londres.jpg";
@@ -199,7 +200,7 @@ export const invitation: Invitation = {
     deadline: undefined,
     body: "Su presencia es muy importante para nosotros. Les pedimos confirmar su asistencia.",
   },
-  music: undefined,
+  music: melancholyHill,
   closing:
     "Gracias por acompañarnos en esta historia. Nos vemos el 23 de enero para celebrar el siguiente paso.",
 };
