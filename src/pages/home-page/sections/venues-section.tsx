@@ -35,7 +35,7 @@ export function VenuesSection() {
                 rel="noreferrer"
               >
                 <MapPin size={14} strokeWidth={1.25} aria-hidden="true" />
-                Ver ubicación
+                <span>Ver ubicación</span>
               </a>
             </Reveal>
           );

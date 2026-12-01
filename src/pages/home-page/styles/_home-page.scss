@@ -89,6 +89,16 @@
     opacity: 0.4;
     cursor: not-allowed;
   }
+
+  .venue-card & {
+    margin-top: auto;
+  }
+
+  svg {
+    display: block;
+    flex-shrink: 0;
+    line-height: 1;
+  }
 }
 
 // ---------------------------------------------------------------------------
@@ -700,9 +710,11 @@
   background: rgba(v.$negro, 0.18);
   color: v.$beige;
 
-  svg {
-    margin-bottom: 1.2rem;
+  > svg {
+    display: block;
+    margin: 0 auto 1.2rem;
     color: v.$olivo-claro;
+    line-height: 1;
   }
 
   h3 {

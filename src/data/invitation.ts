@@ -34,11 +34,11 @@ export const invitation: Invitation = {
     groomFull: "Ángel Gabriel Aguilera Valencia",
   },
   date: "2027-01-23",
-  time: undefined,
+  time: "17:00",
   utcOffset: "-06:00",
   yearsTogether: 16,
   quote:
-    "Después de crecer y elegir juntos cada día, hemos decidido dar el siguiente paso. Y no lo imaginamos sin ustedes.",
+    "La vida nos ha permitido crecer juntos, descubrir el amor y elegirnos una y otra vez. Hoy comienza un nuevo capítulo de nuestra historia, y queremos compartirlo con quienes han sido parte de ella",
   images: {
     hero: { wide: fuenteBeso, tall: fuenteBeso },
     closing: balcon,
@@ -150,6 +150,7 @@ export const invitation: Invitation = {
       name: "Parroquia de la Santa Cruz",
       place: "Cihuatlán, Jalisco",
       icon: "church",
+      time: "17:00",
       mapUrl:
         "https://www.google.com/maps/search/?api=1&query=Parroquia+de+la+Santa+Cruz+Cihuatl%C3%A1n+Jalisco",
     },
@@ -159,6 +160,7 @@ export const invitation: Invitation = {
       name: "Rancho El Agave",
       place: "La Central, Colima",
       icon: "rings",
+      time: "19:00",
       mapUrl:
         "https://www.google.com/maps/search/?api=1&query=Rancho+El+Agave+La+Central+Colima",
     },
@@ -174,7 +176,7 @@ export const invitation: Invitation = {
     },
     {
       time: "20:30",
-      title: "Alimentos - Entradas",
+      title: "Cena",
     },
     {
       time: "05:00",
