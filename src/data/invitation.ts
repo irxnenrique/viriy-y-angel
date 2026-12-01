@@ -4,6 +4,8 @@ import casaRoja from "@app/assets/images/casa-roja.jpg";
 import frenteConFrente from "@app/assets/images/frente-con-frente.jpg";
 import fuenteBeso from "@app/assets/images/fuente-beso.jpg";
 import parejaHacienda from "@app/assets/images/pareja-hacienda.jpg";
+import viriAngelEscaleras from "@app/assets/images/viry-angel-escaleras.jpg";
+import viriAngelFuente from "@app/assets/images/viry-angel-fuente.jpg";
 import melancholyHill from "@app/assets/audio/On Melancholy Hill (Bonus Track) - Matt Forbes.mp3";
 import cartagena from "@app/assets/images/historia/cartagena.jpg";
 import huacachina from "@app/assets/images/historia/huacachina.jpg";
@@ -43,10 +45,10 @@ export const invitation: Invitation = {
     hero: { wide: fuenteBeso, tall: fuenteBeso },
     closing: balcon,
     gallery: [
-      { src: parejaHacienda, alt: "Viry y Ángel en la hacienda" },
+      { src: viriAngelEscaleras, alt: "Viry y Ángel en las escaleras" },
       { src: casaRoja, alt: "Viry y Ángel caminando de la mano" },
       { src: frenteConFrente, alt: "Viry y Ángel frente con frente" },
-      { src: balcon, alt: "Viry y Ángel en el balcón" },
+      { src: viriAngelFuente, alt: "Viry y Ángel en la fuente" },
     ],
   },
   family: [

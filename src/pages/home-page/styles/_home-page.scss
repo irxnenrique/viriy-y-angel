@@ -923,12 +923,13 @@
     overflow-x: auto;
     list-style: none;
     scroll-snap-type: x mandatory;
-    scroll-padding-inline: v.$gutter;
+    scroll-padding-inline-start: v.$gutter;
+    scroll-padding-inline-end: 0;
     scrollbar-width: none;
 
     @include v.wide {
-      padding: 0 calc(12vw + v.$gutter);
-      scroll-padding-inline: calc(12vw + v.$gutter);
+      scroll-padding-inline-start: calc(12vw + v.$gutter);
+      scroll-padding-inline-end: 0;
     }
 
     &::-webkit-scrollbar {
@@ -937,7 +938,7 @@
 
     li {
       flex: none;
-      scroll-snap-align: center;
+      scroll-snap-align: start;
     }
   }
 
