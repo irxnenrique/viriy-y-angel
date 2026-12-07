@@ -188,7 +188,7 @@ export const invitation: Invitation = {
   dressCode: {
     title: "All Black",
     description:
-      "Les pedimos acompañarnos vestidos completamente de negro. Formal, elegante y a su estilo.",
+      "Etiqueta: caballeros de smoking y mujeres en vestido largo, completamente de negro. Formal, elegante y a su estilo.",
   },
   adultsOnly: {
     title: "Solo adultos",
